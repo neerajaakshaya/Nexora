@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA",
+  "description": "Executive revenue operations, analytics, transaction ledger, and customer intelligence dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

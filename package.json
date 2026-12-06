@@ -1,0 +1,11 @@
+{
+  "name": "nexora-dashboard",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "python3 -m http.server 3000 --bind 0.0.0.0 --directory NEXORA",
+    "start": "python3 -m http.server 3000 --bind 0.0.0.0 --directory NEXORA",
+    "build": "node -e \"const fs=require('fs'); const required=['NEXORA/index.html','NEXORA/css/style.css','NEXORA/js/data.js','NEXORA/js/filters.js','NEXORA/js/charts.js','NEXORA/js/dashboard.js','NEXORA/js/transactions.js','NEXORA/js/customers.js','NEXORA/js/reports.js','NEXORA/js/settings.js','NEXORA/js/app.js','NEXORA/README.md']; required.forEach(f=>{if(!fs.existsSync(f))throw new Error('Missing '+f)}); console.log('NEXORA pure HTML5/CSS3/JS verification passed.');\"",
+    "lint": "node -e \"const cp=require('child_process'); ['data','filters','charts','dashboard','transactions','customers','reports','settings','app'].forEach(f=>cp.execFileSync('node',['--check','NEXORA/js/'+f+'.js'],{stdio:'inherit'})); console.log('All JS files passed syntax check.');\""
+  }
+}
